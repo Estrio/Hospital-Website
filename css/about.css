@@ -1,0 +1,299 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+:root {
+    --primary: #3987E0;
+    --primary-dark: #276788;
+    --accent: #5372f0;
+    --text: #111;
+    --muted: #3b3b3b;
+    --bg1: #ECEFFE;
+    --bg2: #CED6FB;
+    --card: #fff;
+    --shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+html,
+body {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none;
+}
+
+/* =======================
+   SECTION HEADERS
+======================= */
+
+.values h2, .story h2 {
+    color: var(--primary-dark);
+    font-size: 46px;
+    margin-bottom: 45px; /* Added extra space for the underline */
+    text-align: center;
+    position: relative;
+}
+
+/* Draws the sleek gradient line */
+.values h2::after, .story h2::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 5px;
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+    border-radius: 10px;
+}   
+
+.hero {
+    background-color: #E8F2FF;
+    text-align: center;
+    padding-top: 4%;
+    padding-bottom: 4%;
+    color: #3987E0;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: rgba(0, 0, 0, 0.8);
+}
+
+.video-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+.video-frame {
+    width: min(1000px, 92%);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(39, 103, 136, 0.25);
+    border: 6px solid #fff; /* Creates a clean "Apple-style" border */
+    background: #000;
+}
+
+.video-frame video {
+    width: 100%;
+    height: auto;
+    display: block; /* Removes weird spacing under the video */
+}
+
+.mv {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 40px 20px;
+    width: min(1100px, 92%);
+    margin: 0 auto;
+}
+
+.card {
+    background-color: #fff;
+    border: 1px solid #e3e8fd;
+    border-top: 5px solid var(--primary); /* Adds the premium pillar look */
+    border-radius: 18px;
+    padding: 35px 30px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.03); 
+    transition: all 0.4s ease-in-out !important;
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+    box-shadow: 0 20px 40px rgba(57, 135, 224, 0.15); /* Deep glow on hover */
+}
+
+.card .icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background-color: #DDE4FF;
+    color: var(--primary);
+    margin-bottom: 15px;
+    font-size: 22px;
+    transition: all 0.3s ease; /* Icon animation */
+}
+
+/* Make the icon pop when hovering the whole card */
+.card:hover .icon {
+    background-color: var(--primary);
+    color: white;
+    transform: scale(1.1);
+}
+
+.card h3 {
+    color: #276788;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #333;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.values {
+    background-color: #E8F2FF;
+    text-align: center;
+    padding: 40px 20px;
+    color: #3987E0;
+}
+
+.values p {
+    color: rgba(0, 0, 0, 0.8);
+    margin-bottom: 34px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(220px, 1fr));
+    gap: 20px;
+    width: min(1100px, 92%);
+    margin: 0 auto;
+}
+
+.value-item {
+    background-color: #fff;
+    border: 1px solid #e3e8fd;
+    border-radius: 16px;
+    padding: 25px 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+    transition: all 0.4s ease-in-out !important;
+}
+
+.value-item:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary);
+    box-shadow: 0 15px 30px rgba(57, 135, 224, 0.12);
+}
+
+.value-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background-color: #E6F0FF;
+    color: var(--primary);
+    margin: 6px auto 15px auto;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+
+.value-item:hover .value-icon {
+    background-color: var(--primary);
+    color: white;
+    transform: scale(1.1);
+}
+
+.value-item h4 {
+    color: #276788;
+    margin-bottom: 6px;
+}
+
+.value-item p {
+    color: #333;
+    font-size: 14px;
+}
+
+.story {
+    padding: 50px 20px;
+    width: min(1000px, 92%);
+    margin: 0 auto;
+}
+
+.story p {
+    color: #444;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+/* Targets ONLY the first paragraph to make it a "Lead" paragraph */
+.story p:first-of-type {
+    font-size: 18px;
+    color: var(--primary-dark);
+    font-weight: 500;
+    border-left: 4px solid var(--primary);
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+.stats {
+    display: grid !important; /* The !important forces it to ignore old flexbox code */
+    grid-template-columns: repeat(2, 1fr) !important; /* Strictly 2 columns, no exceptions */
+    gap: 30px; 
+    padding: 50px 20px 80px;
+    width: min(800px, 92%); 
+    margin: 0 auto;
+    background-color: transparent; 
+}
+
+/* On really small mobile screens, stack them 1x4 so they don't get squished */
+@media (max-width: 600px) {
+    .stats {
+        grid-template-columns: 1fr !important; 
+    }
+}
+
+/* Add this right below it for mobile responsiveness */
+@media (max-width: 900px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr); /* 2x2 grid on tablets */
+    }
+}
+
+@media (max-width: 500px) {
+    .stats {
+        grid-template-columns: 1fr; /* 1 column on phones */
+    }
+}
+
+.stat {
+    background: white;
+    border-radius: 20px;
+    padding: 30px 20px;
+    text-align: center;
+    color: #276788;
+    flex: 1; /* Makes them stretch evenly */
+    border: 1px solid #e3e8fd;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.03);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.stat:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(57, 135, 224, 0.15);
+    border-color: var(--primary);
+}
+
+.stat h3 {
+    font-size: 44px; /* Make the numbers massive */
+    color: var(--primary);
+    margin-bottom: 8px;
+    font-weight: 800;
+}
+

@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+:root {
+    --primary: #3987E0;
+    --primary-dark: #276788;
+    --accent: #5372f0;
+    --text: #111;
+    --muted: #3b3b3b;
+    --bg1: #ECEFFE;
+    --bg2: #CED6FB;
+    --card: #fff;
+    --shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+html,
+body {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none;
+}
+
+
+
+
+.hero {
+    background-color: #E8F2FF;
+    text-align: center;
+    padding-top: 4%;
+    padding-bottom: 4%;
+    color: #3987E0;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: rgba(0, 0, 0, 0.8);
+}
+
+.appointment-card {
+    max-width: 650px;
+    background: #fff;
+    padding: 30px 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(83, 114, 240, 0.15);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #1b2e5b;
+    margin: 40px auto;
+}
+
+.appointment-card h2 {
+    margin-bottom: 20px;
+    font-weight: 700;
+    color: #276788;
+    font-size: 22px;
+    text-align: center;
+}
+
+form fieldset {
+    border: none;
+    margin-bottom: 25px;
+}
+
+form legend {
+    font-weight: 700;
+    font-size: 16px;
+    color: #276788;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+form legend i {
+    color: #276788;
+    font-size: 18px;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.form-row.full-width {
+    margin-bottom: 30px;
+}
+
+.form-row label {
+    font-size: 14px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+    padding: 8px 10px;
+    font-size: 14px;
+    border: 1px solid #d0d7e6;
+    border-radius: 5px;
+    outline: none;
+    font-family: inherit;
+    transition: border-color 0.25s ease;
+}
+
+.form-row input:focus,
+.form-row select:focus,
+.form-row textarea:focus {
+    border-color: #5372f0;
+    box-shadow: 0 0 6px rgba(83, 114, 240, 0.4);
+}
+
+.form-row textarea {
+    resize: vertical;
+    min-height: 70px;
+}
+
+.abtn {
+    width: 100%;
+    background: #5372f0;
+    color: white;
+    font-weight: 700;
+    border: none;
+    padding: 10px 0;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background: #3a54c6;
+}

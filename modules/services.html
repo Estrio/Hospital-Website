@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services • Twin Care Hospital</title>
+    <link rel="stylesheet" href="/css/services.css" />
+    <link rel="stylesheet" href="/css/auth.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <header>
+      <div id="header"></div>
+    </header>
+
+    <section class="hero">
+      <h1>Our Services</h1>
+      <p>Comprehensive healthcare services delivered with excellence and compassion</p>
+    </section>
+
+    <section class="servNav">
+      <a href="javascript:void(0)" class="tab-link active" onclick="openService(event, 'or-tab')">OR Complex</a>
+      <a href="javascript:void(0)" class="tab-link" onclick="openService(event, 'icu-tab')">ICU Complex</a>
+      <a href="javascript:void(0)" class="tab-link" onclick="openService(event, 'er-tab')">Emergency Services</a>
+      <a href="javascript:void(0)" class="tab-link" onclick="openService(event, 'ancillary-tab')">Ancillary</a>
+    </section>
+
+    <div id="services-container">
+      
+      <div id="or-tab" class="service-tab">
+        <section class="servDesc">
+          <h3>OR Complex</h3>
+          <p>Our state-of-the-art operating room complex features advanced surgical technology and equipment to perform a wide range of procedures with precision and safety.</p>
+        </section>
+        <div class="servCon">
+          <div class="servCard">  
+            <img src="/assets/img/or complex.png" alt="Operating Room">
+            <div class="value-item">
+              <div class="value-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3987E0" stroke-width="2">
+                  <polyline points="2 12 6 12 9 5 13 19 16 12 22 12"></polyline>
+                </svg>
+              </div>
+              <h3>OR Complex</h3>
+              <p>State-of-the-art operating rooms equipped with latest technology for complex surgeries</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="icu-tab" class="service-tab hidden">
+        <section class="servDesc">
+          <h3>ICU Complex</h3>
+          <p>Our Intensive Care Unit provides round-the-clock critical care monitoring and treatment with the latest life-support systems and dedicated staff.</p>
+        </section>
+        <div class="servCon">
+          <div class="servCard">  
+            <img src="/assets/img/icu complex.png" alt="ICU Complex">
+            <div class="value-item">
+              <div class="value-icon"><i class="fas fa-heartbeat"></i></div>
+              <h3>Intensive Care Unit</h3>
+              <p>24/7 critical care with advanced monitoring and life support systems</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="er-tab" class="service-tab hidden">
+        <section class="servDesc">
+          <h3>Emergency Services</h3>
+          <p>24/7 emergency care with trauma-certified specialists ready to handle any medical emergency with immediate attention and expert care.</p>
+        </section>
+        <div class="servCon">
+          <div class="servCard">  
+            <img src="/assets/img/er services.png" alt="Emergency Room">
+            <div class="value-item">
+              <div class="value-icon"><i class="fas fa-ambulance"></i></div>
+              <h3>24/7 Emergency Care</h3>
+              <p>Immediate medical attention with trauma-certified specialists</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="ancillary-tab" class="service-tab hidden">
+        <section class="servDesc">
+          <h3>Ancillary Services</h3>
+          <p>Support services that complement primary medical care, ensuring accurate diagnosis and comprehensive treatment plans.</p>
+        </section>
+        <div class="servCon">
+          <div class="servCard">  
+            <img src="/assets/img/ancillary1.png" alt="Diagnostic Imaging">
+            <div class="value-item">
+              <div class="value-icon"><i class="fas fa-x-ray"></i></div>
+              <h3>Diagnostic Imaging</h3>
+              <p>MRI, CT Scan, X-Ray, and Ultrasound services with latest equipment</p>
+            </div>
+          </div>
+          <div class="servCard">  
+            <img src="/assets/img/ancillary2.png" alt="Laboratory Services">
+            <div class="value-item">
+              <div class="value-icon"><i class="fas fa-vial"></i></div>
+              <h3>Laboratory Services</h3>
+              <p>Comprehensive diagnostic testing with quick turnaround times</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div> <section class="values">
+      <h3>Why Choose Twin Care</h3>
+      <p>Comprehensive healthcare services delivered with excellence and compassion</p>
+      <div class="values-grid">
+        <div class="value-item2">
+          <div class="value-icon2"><i class="fas fa-award"></i></div>
+          <h4>Expert Medical Team</h4>
+          <p>Board-certified physicians with years of specialized experience</p>
+        </div>
+        <div class="value-item2">
+          <div class="value-icon2"><i class="fas fa-microscope"></i></div>
+          <h4>Advanced Technology</h4>
+          <p>State-of-the-art equipment and latest medical innovations</p>
+        </div>
+        <div class="value-item2">
+          <div class="value-icon2"><i class="fas fa-heart"></i></div>
+          <h4>Patient-Centered Care</h4>
+          <p>Compassionate approach focused on your comfort and recovery</p>
+        </div>
+      </div>
+    </section>
+
+    <footer id="footer-container"></footer>
+
+    <script src="/js/index.js"></script>
+    <script src="/script/fetching_html.js"></script>
+
+    <script>
+      function openService(evt, tabName) {
+        // Hide all tabs
+        const tabContents = document.querySelectorAll('.service-tab');
+        tabContents.forEach(tab => tab.classList.add('hidden'));
+
+        // Remove active class from all nav links
+        const tabLinks = document.querySelectorAll('.tab-link');
+        tabLinks.forEach(link => link.classList.remove('active'));
+
+        // Show the current tab, and add an "active" class to the button that opened the tab
+        document.getElementById(tabName).classList.remove('hidden');
+        evt.currentTarget.classList.add('active');
+      }
+    </script>
+  </body>
+</html>
